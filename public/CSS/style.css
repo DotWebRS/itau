@@ -1,0 +1,312 @@
+@font-face {
+    font-family: itauDisplay;
+    src: url("../ASSETS/FONTS/ItauDisplay_Rg.ttf");
+}
+html,body{
+    width: 100vw;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: itauDisplay;
+}
+#password-screen{
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #05122d;
+    color: white;
+    background-image: url("../ASSETS/IMG/landing-background2.png");
+    background-position: center;
+    background-size: 110vw auto;
+    background-repeat: no-repeat no-repeat;
+}
+#logo{
+    width: 8vh;
+    display: block;
+    margin: auto;
+    padding-top: 12vh;
+}
+#landing-screen{
+    background-color: transparent;
+    border-radius: 2vh;
+    display: block;
+    margin: auto;    
+    margin-top: 1vh;
+    text-align: center;
+    background-image: url("../ASSETS/IMG/landing-background.png");
+    background-position: center;
+    background-size: 100% 40%;
+    background-repeat: no-repeat no-repeat;
+    display: none;
+}
+#landscape-screen{
+    background-color: transparent;
+    border-radius: 2vh;
+    display: block;
+    margin: auto;    
+    margin-top: 5vh;
+    text-align: center;
+    background-position: center;
+    background-repeat: no-repeat no-repeat;
+    display: none;
+}
+#landing-screen h1{
+    font-weight: bolder;
+    margin-bottom: 0vh;
+}
+#landing-screen h1:last-of-type{
+    margin-bottom: 4vh;
+} 
+#landing-screen p{
+    margin-top:0;
+    margin-bottom: 0;
+    padding: 0;
+}
+#landing-screen .submit{
+    color: white;
+    font-weight: bolder;
+    font-size: 2.5vh;
+    margin-top: 35vh;
+    margin-bottom: 5vh;
+    background-color: #ef9145;
+    border: #13243f 2px solid;
+    border-radius: 50vw;
+    width: 13vw;
+    height: 5vh;
+    text-align: center;
+}
+#password-form{
+    background-color: #111d38;
+    border-radius: 2vh;
+    width: 100%;
+    display: block;
+    margin: auto;    
+    margin-top: 5vh;
+    text-align: center;
+}
+#password-form h1{
+    font-weight: bolder;
+    width: 100%;
+}
+#pass-div{
+    display: block;
+    margin: auto;
+    width: 16.6vw;
+}
+
+#password{
+    background-color: #111e37;
+    border: #13243f 2px solid;
+    border-radius: 50vw;
+    height: 5vh;
+    width: 13vw;
+    margin-left: -1vw;
+    text-align: center;
+    color: white;
+}
+#password-form .submit{
+    color: white;
+    font-weight: bolder;
+    font-size: 2.5vh;
+    margin-top: 2vh;
+    margin-bottom: 5vh;
+    background-color: #ef9145;
+    border: #13243f 2px solid;
+    border-radius: 50vw;
+    width: 13vw;
+    height: 5vh;
+    padding-top: 0.5vh;
+    text-align: center;
+}
+#lock{
+    display: block;
+    margin: auto;
+    padding-top: 5vh;
+    width: 3vw;
+}
+#error{
+    padding-top: 1vh;
+    color: red;
+    display: none;
+}
+#show-hide img{
+    margin-left: -2vw;
+    width: 1.3vw;
+}
+#mobile-instructions{
+    background-image: url("../ASSETS/IMG/mobile-instructions.png");
+    background-position: center;
+    background-repeat: no-repeat no-repeat;
+    background-size: 100% 100%;
+    height: 80vh;
+    width: 100vw;
+    display: block;
+    margin: auto;
+    display: none;
+}
+#desktop-instructions{
+    background-image: url("../ASSETS/IMG/desktop-instructions.png");
+    background-position: top center;
+    background-repeat: no-repeat no-repeat;
+    background-size: 90% 60%;
+    height: 80vh;
+    width: 100vw;
+    display: block;
+    margin: auto;
+    display: none;
+    margin-top: 10vh;
+}
+.popup{
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    background-color: #05122d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup p{
+    margin-top: 10%;
+    margin-bottom: 10%;
+    font-size: 1.3em;
+}
+.popup button{
+    width: 13.6vw;
+    height: 5vh;
+    margin-bottom: 2vh;
+    border-radius: 2vh;
+    border: none;
+    color: white;
+}
+.popup .no{
+    background-color: #e66b65;
+    margin-right: 5%;
+    box-shadow: 0px 5px rgba(255, 188, 183, 0.5);
+}
+.popup .yes{
+    background-color: #b6cc69;
+    box-shadow: 0px 5px rgba(182, 204, 105, 0.5);
+}
+#close-popup p{
+    margin-bottom: 5%;
+}
+.popup div{
+    display: block;
+    margin: auto;
+    background-color: #fdf2eb;
+    border-radius: 2vh;
+    text-align: center;   
+    font-weight: bold; 
+    height: 25vh;
+}
+#canvas{
+    padding: 0;
+    margin: 0;
+    z-index: -1;
+    position: absolute;
+    top:0;
+    left:0;
+}
+#intro-canvas{
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+}
+.fadeOut {
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s 3s, opacity 3s linear;
+}
+.fadeIn {
+    visibility: visible;
+    opacity: 1;
+    transition: visibility 0s 0s, opacity 1s linear;
+}
+@media only screen and (max-width: 812px) {
+    #password-screen h1{
+        font-size: 0.9em;
+    }
+    #password-screen p{
+        font-size: 0.7em;
+    }
+    #lock{
+        width: 4vw;
+        margin-bottom: 1vh;
+    }
+    #password{
+        display: block;
+        margin: auto;
+        width: 100%;
+    }
+    #pass-div span img{
+        width: 15%;
+        margin-top: -7.5vh;
+        margin-left: 10vw;
+    }
+}
+@media only screen and (max-width: 600px) {
+    #landing-screen .submit{
+        width: 33.3%;
+    }
+    #pass-div{
+        width: 33%;
+    }
+    #password{
+        width: 100%;
+        display: block;
+        margin: auto;
+    }
+    #password-form .submit{
+        width: 33.3%;
+    }
+    .popup p{
+        margin-top: 10%;
+        margin-bottom: 5%;
+        font-size: 1em;
+    }
+    .popup button{
+        width: 40%;
+        height: 15%;
+        margin-bottom: 2vh;
+        border-radius: 2vh;
+        border: none;
+        color: white;
+    }
+    #pass-div span img{
+        margin-left: 18vw;
+    }
+    .popup .no{
+        background-color: #e66b65;
+        margin-right: 5%;
+        box-shadow: 0px 5px rgba(255, 188, 183, 0.5);
+    }
+    .popup .yes{
+        background-color: #b6cc69;
+        box-shadow: 0px 5px rgba(182, 204, 105, 0.5);
+    }
+    .popup div{
+        height: 50vh;
+    }
+  }
+
+  @media only screen and (min-device-width: 480px) 
+                     and (max-device-width: 850px) 
+                     and (orientation: landscape) {
+                        #pass-div{
+                            
+                            font-size: 0.5em;
+                        }
+                        #pass-div span img{
+                            margin-left: 12vw;
+                            margin-top: -8vh;
+                            width: 1.6vw;
+                        }              
+  }

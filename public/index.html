@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Itaú</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link rel="icon" href="ASSETS/TEXTURES/logo.png" type="image/icon type">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="./CSS/style.css">
+    
+</head>
+  <body>
+    <div class="col-md-12" id="password-screen">
+        <img id="logo" src="ASSETS/TEXTURES/logo.png">
+        <div class="col-md-4" id = "password-form">
+            <img id="lock" src="ASSETS/IMG/lock.png">
+            <h1>This experience</h1>
+            <h1>is protected.</h1>
+            <p>Please enter the password.</p>
+            <div id="pass-div">
+              <input type="password" id="password"><span id="show-hide"><img src="ASSETS/IMG/show-password-icon.png"></span>
+            </div>
+              <p id="error">Password you entered is incorrect. Please try again.</p>
+            <button class="submit" id="password-button">Enter</button>
+        </div>
+        <div class="col-md-4" id="landing-screen">
+            <h1>Welcome to the Itaú</h1>
+            <h1>Universe</h1>
+            <p>Ready to begin your onboarding?</p>
+            <p>This require viewing from your mobile device.</p>
+            <p>If ready, press start</p>
+            <button class="submit" id="start">Start</button>
+        </div>
+        <div class="col-md-4" id="landscape-screen">
+          <p>Your device have to be in landscape mode to enter this experience.</p>
+        </div>
+        <div id="mobile-instructions">
+        </div>
+        <div id="desktop-instructions">
+        </div>
+    </div>
+      
+    <!-- Optional JavaScript -->
+    <script src="JS/client-landing.js"></script>
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+  </body>
+</html>
